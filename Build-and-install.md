@@ -20,7 +20,7 @@ $> cd build
 In the build directory issue
 
 $> cmake ../ -DCMAKE_BUILD_TYPE=release
-~~~~
+
 If there are any issues with the prerequisites, cmake will tell you about it at this stage. If this goes smoothly, you just have to make:
   $> make
 That's it. The binary should now be located in the root of your build tree. You can copy it to somewhere where the system finds it.
